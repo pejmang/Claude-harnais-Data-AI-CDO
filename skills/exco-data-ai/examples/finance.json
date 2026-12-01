@@ -1,0 +1,18 @@
+{
+  "company": "Example Insurance (fictional)", "unit": "k EUR", "horizon": 4,
+  "discount_rate": {"value": 0.1, "source": "A"},
+  "ebitda_baseline": {"value": 60000, "source": "D"},
+  "budget": {"status": "partial", "year1_amount": 700, "line": "Data transformation 2027"},
+  "options": [
+    {"id": "0", "name": "Do nothing", "type": "do_nothing", "lines": [
+      {"label": "Rising handling cost", "nature": "loss", "amounts": [0, 300, 600, 900], "source": "A"}
+    ]},
+    {"id": "A", "name": "Bought AI assistant for claims handling", "lines": [
+      {"label": "Integration with the claims system", "nature": "capex", "amounts": [600, 100, 0, 0], "source": "A"},
+      {"label": "Change management and compliance", "nature": "project_opex", "amounts": [300, 100, 0, 0], "source": "A"},
+      {"label": "Licences and usage", "nature": "run_opex", "amounts": [150, 400, 450, 450], "source": "A"},
+      {"label": "External handling costs removed", "nature": "saving", "amounts": [100, 900, 1600, 1800], "source": "A"},
+      {"label": "Fraud avoided", "nature": "avoided_risk", "amounts": [0, 100, 200, 200], "source": "A"}
+    ]}
+  ]
+}

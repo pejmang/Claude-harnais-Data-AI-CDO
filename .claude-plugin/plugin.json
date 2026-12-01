@@ -1,0 +1,23 @@
+{
+  "name": "exco-data-ai",
+  "description": "Harness to prepare and simulate a decision for a Data or AI project.",
+  "version": "2.0.0-beta.1",
+  "author": {
+    "name": "Pejman Gohari",
+    "url": "https://github.com/pejmang"
+  },
+  "homepage": "https://github.com/pejmang/Claude-harnais-Data-AI-CDO",
+  "repository": "https://github.com/pejmang/Claude-harnais-Data-AI-CDO",
+  "license": "MIT",
+  "keywords": [
+    "claude-skills",
+    "claude-code",
+    "executive-committee",
+    "data",
+    "ai",
+    "cdo",
+    "governance",
+    "c-level",
+    "subagents"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "company": "Example Insurance (fictional)",
+  "topic": "Do we roll out a bought AI assistant to claims handling?",
+  "date": "2026-12-01", "mode": "smart", "stance": "balanced", "group": false,
+  "votes": [
+    {"role": "CFO", "preferred_option": "A", "positions": {"A": "FOR_IF"}, "obligation_vetoes": [], "score": 6, "argument": "Profitable in the central case, year 1 over budget"},
+    {"role": "CIO", "preferred_option": "A", "positions": {"A": "FOR"}, "obligation_vetoes": [], "score": 7, "argument": "Feasible integration, purchase with exit clause"},
+    {"role": "CDAO", "preferred_option": "A", "positions": {"A": "FOR_IF"}, "obligation_vetoes": [], "score": 7, "argument": "Clear value if a baseline exists"},
+    {"role": "CISO", "preferred_option": "A", "positions": {"A": "FOR_IF"}, "obligation_vetoes": [], "score": 6, "argument": "Sensitive data held by a third party"}
+  ],
+  "obligations": [
+    {"id": "O1", "text": "Data protection impact assessment", "nature": "mandatory", "status": "plan",
+     "legal_deadline": null, "compliance_date": "2027-02-15", "owner": "DPO", "source": "GDPR art. 35, applicability to be confirmed"},
+    {"id": "O2", "text": "Voluntary certification of the AI management system", "nature": "recommended", "status": "risk_accepted",
+     "legal_deadline": null, "compliance_date": null, "owner": "CEO", "source": "voluntary standard"}
+  ],
+  "decision": {
+    "verdict": "GO_WITH_CONDITIONS", "option": "A",
+    "headline": "Launch on a pilot scope; rollout depends on measured gains.",
+    "rationale": ["The gap with doing nothing is positive in the central case", "Almost everything rests on assumptions: release in tranches"],
+    "launch_date": "2027-03-01",
+    "commitment": {"short_term": "Pilot and integration in 2027", "long_term": "Annual run cost and vendor dependency",
+      "benefits": "Lower external costs from year 2", "losses_and_risks": "Negative year 1, downside NPV to watch",
+      "cost_of_inaction": "Rising handling cost", "business_impact": "Claims teams, staff consultation to plan"},
+    "shareholders": "Limited year 1 effect, visible gain afterwards",
+    "conditions": [
+      {"what": "Secure the year 1 budget top-up", "who": "CFO", "due": "2027-01-15", "origin": ["budget", "CFO"]},
+      {"what": "Baseline and pilot stop threshold", "who": "CDAO", "due": "2027-02-28", "origin": ["CDAO"]},
+      {"what": "Vendor security review and exit clause", "who": "CISO", "due": "2027-02-15", "origin": ["CISO"]}
+    ],
+    "overrides": [], "group_split": {"central": [], "local": []},
+    "dissent": ["The CFO finds the gains optimistic"],
+    "reversal_triggers": ["Pilot gains below half the assumption: stop"],
+    "next_steps": {"d30": ["Approve the budget"], "d90": ["Start the pilot"]}
+  }
+}

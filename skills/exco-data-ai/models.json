@@ -1,0 +1,25 @@
+{
+  "_note": "Aliases passed to the model parameter of the sub-agent tool. 'session' = the conversation model. Edit freely.",
+  "smart": {
+    "ceo": "session",
+    "cfo": "sonnet",
+    "cio": "sonnet",
+    "cdao": "sonnet",
+    "ciso": "sonnet"
+  },
+  "deep": {
+    "ceo": "opus",
+    "cfo": "opus",
+    "cio": "sonnet",
+    "cdao": "opus",
+    "ciso": "opus",
+    "deputies": "haiku",
+    "benchmark": "sonnet",
+    "debate": "sonnet",
+    "challenger": "opus"
+  },
+  "fable": {
+    "ceo": "fable",
+    "challenger": "fable"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "exco-data-ai",
+  "description": "Harness to prepare and simulate a decision for a Data or AI project.",
+  "owner": {
+    "name": "Pejman Gohari",
+    "url": "https://github.com/pejmang"
+  },
+  "plugins": [
+    {
+      "name": "exco-data-ai",
+      "description": "Harness to prepare and simulate a decision for a Data or AI project.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/pejmang/Claude-harnais-Data-AI-CDO"
+    }
+  ]
+}
